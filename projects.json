@@ -1,0 +1,272 @@
+[
+  {
+    "image": "assets/00.webp",
+    "title": "Warm Minimal Bedroom",
+    "category": "Interior & Architecture",
+    "original": "2.png"
+  },
+  {
+    "image": "assets/01.webp",
+    "title": "Bedroom \u2014 Lighting Study",
+    "category": "Interior & Architecture",
+    "original": "bed1 lit.png"
+  },
+  {
+    "image": "assets/02.webp",
+    "title": "Interior \u2014 Render Study",
+    "category": "Interior & Architecture",
+    "original": "bed1 render.png"
+  },
+  {
+    "image": "assets/03.webp",
+    "title": "Bedroom Interior",
+    "category": "Interior & Architecture",
+    "original": "bed1 ren.png"
+  },
+  {
+    "image": "assets/04.webp",
+    "title": "Bedroom \u2014 Interior Visualization",
+    "category": "Interior & Architecture",
+    "original": "bed ren2.png"
+  },
+  {
+    "image": "assets/05.webp",
+    "title": "Timber House \u2014 Final Render",
+    "category": "Architecture",
+    "original": "house ren.png"
+  },
+  {
+    "image": "assets/06.webp",
+    "title": "Residential Architecture",
+    "category": "Architecture",
+    "original": "house1 ren.png"
+  },
+  {
+    "image": "assets/07.webp",
+    "title": "House Concepts",
+    "category": "Architecture",
+    "original": "houses.png"
+  },
+  {
+    "image": "assets/08.webp",
+    "title": "Timber House \u2014 Modeling",
+    "category": "Architecture",
+    "original": "house1 solid.png"
+  },
+  {
+    "image": "assets/09.webp",
+    "title": "House \u2014 Structural Study",
+    "category": "Architecture",
+    "original": "house2 solid.png"
+  },
+  {
+    "image": "assets/10.webp",
+    "title": "House \u2014 Model Breakdown",
+    "category": "Architecture",
+    "original": "house3 solid.png"
+  },
+  {
+    "image": "assets/11.webp",
+    "title": "House \u2014 Construction",
+    "category": "Architecture",
+    "original": "house4 solid.png"
+  },
+  {
+    "image": "assets/12.webp",
+    "title": "House \u2014 Modeling Study",
+    "category": "Architecture",
+    "original": "house5 solid.png"
+  },
+  {
+    "image": "assets/13.webp",
+    "title": "House \u2014 Structure",
+    "category": "Architecture",
+    "original": "house6 solid.png"
+  },
+  {
+    "image": "assets/14.webp",
+    "title": "Interior \u2014 Ambient Lighting",
+    "category": "Interior & Architecture",
+    "original": "interior1.png"
+  },
+  {
+    "image": "assets/15.webp",
+    "title": "Interior \u2014 Cinematic Render",
+    "category": "Interior & Architecture",
+    "original": "interior.png"
+  },
+  {
+    "image": "assets/16.webp",
+    "title": "Office Interior",
+    "category": "Interior & Architecture",
+    "original": "office ren.png"
+  },
+  {
+    "image": "assets/17.webp",
+    "title": "Office \u2014 Model Study",
+    "category": "Process & Breakdown",
+    "original": "office solid.png"
+  },
+  {
+    "image": "assets/18.webp",
+    "title": "Interior \u2014 Room Design",
+    "category": "Interior & Architecture",
+    "original": "c1.png"
+  },
+  {
+    "image": "assets/19.webp",
+    "title": "Interior \u2014 Corridor",
+    "category": "Interior & Architecture",
+    "original": "c3.png"
+  },
+  {
+    "image": "assets/20.webp",
+    "title": "Room \u2014 Layout Study",
+    "category": "Interior & Architecture",
+    "original": "c4.png"
+  },
+  {
+    "image": "assets/21.webp",
+    "title": "Interior \u2014 Visualization",
+    "category": "Interior & Architecture",
+    "original": "c6.png"
+  },
+  {
+    "image": "assets/22.webp",
+    "title": "Office \u2014 Workspace",
+    "category": "Interior & Architecture",
+    "original": "c8.png"
+  },
+  {
+    "image": "assets/23.webp",
+    "title": "Office \u2014 Lighting",
+    "category": "Interior & Architecture",
+    "original": "c10.png"
+  },
+  {
+    "image": "assets/24.webp",
+    "title": "Tree \u2014 Environment Asset",
+    "category": "Environment & Props",
+    "original": "tree.png"
+  },
+  {
+    "image": "assets/25.webp",
+    "title": "Tree \u2014 Natural Environment",
+    "category": "Environment & Props",
+    "original": "tree1.png"
+  },
+  {
+    "image": "assets/26.webp",
+    "title": "Tree \u2014 Modeling Study",
+    "category": "Environment & Props",
+    "original": "tree2.png"
+  },
+  {
+    "image": "assets/27.webp",
+    "title": "Hard Surface \u2014 Rifle",
+    "category": "Hard Surface",
+    "original": "gun2 ren.png"
+  },
+  {
+    "image": "assets/28.webp",
+    "title": "Weapon \u2014 Model Study",
+    "category": "Hard Surface",
+    "original": "gun2.PNG"
+  },
+  {
+    "image": "assets/29.webp",
+    "title": "Hard Surface \u2014 Asset",
+    "category": "Hard Surface",
+    "original": "gun.PNG"
+  },
+  {
+    "image": "assets/30.webp",
+    "title": "Mechanical Turret",
+    "category": "Hard Surface",
+    "original": "turret.PNG"
+  },
+  {
+    "image": "assets/31.webp",
+    "title": "Sneaker \u2014 Product Model",
+    "category": "Product & Props",
+    "original": "shoe ren.PNG"
+  },
+  {
+    "image": "assets/32.webp",
+    "title": "Sneaker \u2014 Model Breakdown",
+    "category": "Product & Props",
+    "original": "shoe solid.PNG"
+  },
+  {
+    "image": "assets/33.webp",
+    "title": "Character \u2014 Model",
+    "category": "Characters",
+    "original": "char ren.PNG"
+  },
+  {
+    "image": "assets/34.webp",
+    "title": "Character \u2014 Modeling Study",
+    "category": "Characters",
+    "original": "char ren1.PNG"
+  },
+  {
+    "image": "assets/35.webp",
+    "title": "Industrial Product \u2014 Filter",
+    "category": "Product & Props",
+    "original": "filter.png"
+  },
+  {
+    "image": "assets/36.webp",
+    "title": "Product \u2014 Desk Lamp",
+    "category": "Product & Props",
+    "original": "lamp1.png"
+  },
+  {
+    "image": "assets/37.webp",
+    "title": "Product \u2014 Lamp Model",
+    "category": "Product & Props",
+    "original": "lamp3.png"
+  },
+  {
+    "image": "assets/38.webp",
+    "title": "Furniture \u2014 Interior Study",
+    "category": "Interior & Architecture",
+    "original": "task.png"
+  },
+  {
+    "image": "assets/39.webp",
+    "title": "Furniture \u2014 Model Study",
+    "category": "Process & Breakdown",
+    "original": "task2.PNG"
+  },
+  {
+    "image": "assets/40.webp",
+    "title": "Room \u2014 Lighting Breakdown",
+    "category": "Interior & Architecture",
+    "original": "room lit.png"
+  },
+  {
+    "image": "assets/41.webp",
+    "title": "Room \u2014 Solid View",
+    "category": "Process & Breakdown",
+    "original": "room solid.png"
+  },
+  {
+    "image": "assets/42.webp",
+    "title": "Interior \u2014 Warm Lighting",
+    "category": "Interior & Architecture",
+    "original": "zen.jpg"
+  },
+  {
+    "image": "assets/43.webp",
+    "title": "Interior \u2014 Render Breakdown",
+    "category": "Interior & Architecture",
+    "original": "zen1.PNG"
+  },
+  {
+    "image": "assets/44.webp",
+    "title": "Street \u2014 Environment",
+    "category": "Environment & Props",
+    "original": "street.png"
+  }
+]
